@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+pydantic
+# optional: ultralytics opencv-python  # YOLO production path
