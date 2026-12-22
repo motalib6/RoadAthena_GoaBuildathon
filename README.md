@@ -18,6 +18,9 @@ Automatic accident detection from CCTV/video, severity grading, live dispatcher 
 
 **Detect → Grade → Alert → Route**
 
+### 🌐 Live: [roadathena.vercel.app](https://roadathena.vercel.app/) · API: [/api/health](https://roadathena.vercel.app/api/health)
+Frontend + FastAPI serverless backend (`frontend/api/index.py`) deploy together on Vercel from this repo. Mirror: [GitHub Pages](https://motalib6.github.io/RoadAthena_GoaBuildathon/) (UI, demo fallback).
+
 </div>
 
 ---
